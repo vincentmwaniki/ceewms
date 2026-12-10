@@ -1,0 +1,2 @@
+const fs = require("fs"), pool = require("./db");
+(async () => { try { await pool.query(fs.readFileSync("schema.sql", "utf8")); const r = await pool.query("SELECT table_name FROM information_schema.tables WHERE table_schema='public' ORDER BY 1"); console.log("Tables:", r.rows.map((x) => x.table_name).join(", ")); } catch (e) { console.error("Failed:", e.message); } finally { await pool.end(); } })();
