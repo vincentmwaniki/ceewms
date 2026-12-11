@@ -1,1 +1,31 @@
-{"name":"ceewms-backend","version":"0.2.0","main":"server.js","scripts":{"start":"node server.js","migrate":"node migrate.js"},"dependencies":{"africastalking":"^0.8.4","bcryptjs":"^2.4.3","cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.19.2","jsonwebtoken":"^9.0.2","multer":"^1.4.5-lts.1","nodemailer":"^10.6.1","pg":"^8.12.0"}}
+{
+  "name": "ceewms-backend",
+  "version": "0.2.0",
+  "description": "API server for the County Environmental Enforcement and Waste Management System (CEEWMS).",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node migrate.js",
+    "seed": "node seed.js",
+    "create-admin": "node create-admin.js",
+    "create-county-admin": "node create-county-admin.js",
+    "check:isolation": "node check-isolation.js"
+  },
+  "dependencies": {
+    "africastalking": "^0.8.4",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^10.6.1",
+    "pg": "^8.12.0"
+  }
+}
